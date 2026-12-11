@@ -2,3 +2,4 @@
 *.txt -text
 *.ipynb -text
 round3/*.json -text
+round4/*.json -text

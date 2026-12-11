@@ -57,10 +57,10 @@ def fetch(row):
     print(row['day'],'verified',flush=True)
 
 
-def prepare(roles):
+def prepare(roles, split=SPLIT):
     CACHE.mkdir(exist_ok=True)
     with ThreadPoolExecutor(5) as pool:
-        list(pool.map(fetch,[r for role in roles for r in SPLIT[role]]))
+        list(pool.map(fetch,[r for role in roles for r in split[role]]))
 
 
 if __name__=='__main__':

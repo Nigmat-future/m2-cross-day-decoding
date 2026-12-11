@@ -1,0 +1,182 @@
+{
+  "train": [
+    {
+      "day": "20210104",
+      "id": "5ec8b8b8-5da8-42c6-8d4a-e33e7446b69a",
+      "size": 47742530,
+      "path": "sub-Monkey-N/sub-Monkey-N_ses-20210104_ecephys.nwb"
+    },
+    {
+      "day": "20210108",
+      "id": "acbd8b85-fd9f-416f-9c3c-f961fddf15b1",
+      "size": 37261154,
+      "path": "sub-Monkey-N/sub-Monkey-N_ses-20210108_ecephys.nwb"
+    },
+    {
+      "day": "20210122",
+      "id": "73043523-d8a2-466e-aaf0-48ac4edff9fb",
+      "size": 46640418,
+      "path": "sub-Monkey-N/sub-Monkey-N_ses-20210122_ecephys.nwb"
+    },
+    {
+      "day": "20210225",
+      "id": "6da5e5a6-3d9a-4b6f-b8b3-364329bcdfe4",
+      "size": 39846754,
+      "path": "sub-Monkey-N/sub-Monkey-N_ses-20210225_ecephys.nwb"
+    },
+    {
+      "day": "20210227",
+      "id": "828f6a75-4d33-408c-8b3f-85146c88d61d",
+      "size": 40464066,
+      "path": "sub-Monkey-N/sub-Monkey-N_ses-20210227_ecephys.nwb"
+    },
+    {
+      "day": "20210312",
+      "id": "d7cb4dcf-548a-468f-89f7-82502420ec91",
+      "size": 46010178,
+      "path": "sub-Monkey-N/sub-Monkey-N_ses-20210312_ecephys.nwb"
+    },
+    {
+      "day": "20210319",
+      "id": "33a9fe91-69e8-4da4-b96a-1284bee3fbc4",
+      "size": 44585848,
+      "path": "sub-Monkey-N/sub-Monkey-N_ses-20210319_ecephys.nwb"
+    },
+    {
+      "day": "20210329",
+      "id": "cc7d84ed-a94c-4c6c-976d-d9f7e5db3c52",
+      "size": 39502546,
+      "path": "sub-Monkey-N/sub-Monkey-N_ses-20210329_ecephys.nwb"
+    }
+  ],
+  "valid": [
+    {
+      "day": "20210330",
+      "id": "9ca7899e-4a19-431a-8275-2d5960032e9e",
+      "size": 40958562,
+      "path": "sub-Monkey-N/sub-Monkey-N_ses-20210330_ecephys.nwb"
+    }
+  ],
+  "test": [
+    {
+      "day": "20220401",
+      "id": "98792375-2f0b-4c31-a02c-0e921ab65791",
+      "size": 34961586,
+      "path": "sub-Monkey-N/sub-Monkey-N_ses-20220401_ecephys.nwb"
+    },
+    {
+      "day": "20220413",
+      "id": "cea7f99c-cf84-414f-a387-4135b9186676",
+      "size": 40760152,
+      "path": "sub-Monkey-N/sub-Monkey-N_ses-20220413_ecephys.nwb"
+    },
+    {
+      "day": "20220421",
+      "id": "8b81ca71-8016-4c86-98d5-97a58be1bbd1",
+      "size": 40693896,
+      "path": "sub-Monkey-N/sub-Monkey-N_ses-20220421_ecephys.nwb"
+    },
+    {
+      "day": "20220510",
+      "id": "be9f91f1-07bb-418c-a5fb-d29afb682e54",
+      "size": 39097288,
+      "path": "sub-Monkey-N/sub-Monkey-N_ses-20220510_ecephys.nwb"
+    },
+    {
+      "day": "20220601",
+      "id": "aaf317f9-d37e-4547-8913-0e3b0b657643",
+      "size": 40417202,
+      "path": "sub-Monkey-N/sub-Monkey-N_ses-20220601_ecephys.nwb"
+    },
+    {
+      "day": "20220722",
+      "id": "ddbe8cb6-bfd0-4a22-af03-596d2950669b",
+      "size": 40859986,
+      "path": "sub-Monkey-N/sub-Monkey-N_ses-20220722_ecephys.nwb"
+    },
+    {
+      "day": "20220805",
+      "id": "ef6ac1ba-ed80-41fb-9ba6-39d2aa81226c",
+      "size": 38838370,
+      "path": "sub-Monkey-N/sub-Monkey-N_ses-20220805_ecephys.nwb"
+    },
+    {
+      "day": "20220822",
+      "id": "81516572-c42c-4192-ba08-f2171fea114b",
+      "size": 35926338,
+      "path": "sub-Monkey-N/sub-Monkey-N_ses-20220822_ecephys.nwb"
+    },
+    {
+      "day": "20220902",
+      "id": "aa2cf201-22c9-4a3f-8a55-ca5e05365e56",
+      "size": 35065010,
+      "path": "sub-Monkey-N/sub-Monkey-N_ses-20220902_ecephys.nwb"
+    },
+    {
+      "day": "20220919",
+      "id": "63fbe993-d1e8-45db-9cb4-d7d77815cac9",
+      "size": 34803576,
+      "path": "sub-Monkey-N/sub-Monkey-N_ses-20220919_ecephys.nwb"
+    },
+    {
+      "day": "20221003",
+      "id": "b02c7c7a-f804-4722-8ae0-41ab69b66d1a",
+      "size": 34031128,
+      "path": "sub-Monkey-N/sub-Monkey-N_ses-20221003_ecephys.nwb"
+    },
+    {
+      "day": "20221102",
+      "id": "a8d4ed18-f1d4-4d16-9e3c-bc234d14d2db",
+      "size": 40377160,
+      "path": "sub-Monkey-N/sub-Monkey-N_ses-20221102_obj-3s4gm4_ecephys.nwb"
+    },
+    {
+      "day": "20230113",
+      "id": "4797daca-9910-4008-bcc2-261f6c63e313",
+      "size": 43617240,
+      "path": "sub-Monkey-N/sub-Monkey-N_ses-20230113_ecephys.nwb"
+    },
+    {
+      "day": "20230203",
+      "id": "99bfb0ac-b45b-4fbd-9179-8086674fcf5d",
+      "size": 40807016,
+      "path": "sub-Monkey-N/sub-Monkey-N_ses-20230203_ecephys.nwb"
+    },
+    {
+      "day": "20230214",
+      "id": "603c3ddb-cb38-41c2-b702-13782362670e",
+      "size": 39750824,
+      "path": "sub-Monkey-N/sub-Monkey-N_ses-20230214_ecephys.nwb"
+    },
+    {
+      "day": "20230317",
+      "id": "9c10a2be-f5fd-424f-a428-b8fba7a2fd1f",
+      "size": 41608194,
+      "path": "sub-Monkey-N/sub-Monkey-N_ses-20230317_ecephys.nwb"
+    },
+    {
+      "day": "20230407",
+      "id": "de369e54-9b68-4f5c-b8dc-b843b3ce132d",
+      "size": 40630514,
+      "path": "sub-Monkey-N/sub-Monkey-N_ses-20230407_ecephys.nwb"
+    },
+    {
+      "day": "20230426",
+      "id": "0a19452f-eca0-4874-bc5c-5aade18d7d75",
+      "size": 39814434,
+      "path": "sub-Monkey-N/sub-Monkey-N_ses-20230426_ecephys.nwb"
+    },
+    {
+      "day": "20230608",
+      "id": "3301fbce-91da-4795-9216-75de4864c563",
+      "size": 41247192,
+      "path": "sub-Monkey-N/sub-Monkey-N_ses-20230608_ecephys.nwb"
+    },
+    {
+      "day": "20230621",
+      "id": "9f72e8a2-1132-4255-80bb-adc7d8bbdf90",
+      "size": 38365864,
+      "path": "sub-Monkey-N/sub-Monkey-N_ses-20230621_ecephys.nwb"
+    }
+  ]
+}

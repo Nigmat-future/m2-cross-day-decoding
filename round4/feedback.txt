@@ -1,0 +1,15 @@
+Round 4. Override the original date counts and code-generation seed. Submit one original runnable PyTorch model and loss. Start from your own attached strongest previous design. Both teams get this exact brief, their own source only, a single attempt and no tools. Return ONLY Python source, no markdown, no narrative. Keep code compact. No imports except torch, torch.nn, torch.nn.functional and math. Don't change global state or read files. Same original preprocessing, optimizer, horizon, 60000 parameter budget, device and latency rules.
+
+Both designs train from scratch on the same 8 early dates in 2021 (210063 bins) and are blind-scored on 20 new dates ALL at least a year later, same animal, two task styles. No test information, adaptation, persistent state, batch dependence at eval, or future frames. Improve long-term drift AND systematic undershooting of true speed peaks. Design for severely shifted gain, noise and electrode tuning without sacrificing overall R2. Keep CPU p99 under 20 ms on PyTorch 2.2. Avoid expensive convolutions. No test-time learning or leaked labels. Use only [B,98,32] inputs. Absolute day and channel metadata are unavailable.
+
+Primary score = median of three seeds' means of the 20 per-day variance-weighted R2 scores. A clear lead requires +0.03, 15/20 daily wins, all three seeds valid and p99 below the limit. Secondary: fastest-bin MAE (same as original), worst-5-day R2, and peak amplitude deficit. Each output separately: within each contiguous same-direction excursion exceeding its train 95th absolute percentile, evaluate at the first maximum absolute true speed. At each such event the directional amplitude is max(0,sign(y)*prediction). Daily deficit = sum of positive shortfalls vs abs(y), divided by sum abs(y) at those peaks. Overshoot and peak MAE reported separately. Avoid solving underestimation by uniformly inflating all outputs. No changes to the runner. Loss only gets a shuffled mini-batch of train-standardized targets and predictions.
+
+Common feedback on PREVIOUS dates (excluded from new test). Architecture | R2 over 20 days | last 10 | worst five | fast MAE
+Astra v3  .13281   .05440  -.01288  .041172
+Claude v2 .12804   .06377  -.01154  .041336
+Claude v3 .06989  -.01485  -.17831  .039638
+Astra v2  .12104   .04132  -.03216  .041245
+Ridge     .05974   .03286   .00502  .047027
+Both best designs can yield negative R2 on some days. A lower fast MAE alone can accompany poor aggregate R2. There is no access to other teams' designs. Use no tools or external information. Do not ask questions. Submit code only.
+
+Your own starting point follows.
