@@ -1,0 +1,10 @@
+Round 2: refine your attached submission #2 or replace it. All the original interface and training constraints above still apply. Your previous solution appears below, not the opponent's. Both contestants receive identical feedback. We will train each fixed architecture on three paired seeds and compare medians. The four later dates now count as a retrospective REPLAY, not a fresh blind test. No date rules. Never hardcode values from the scores.
+
+Public validation R2 on the next day and four later-day R2 scores, in chronological order:
+Ridge .2371 | .2129 .2009 .1532 .1108
+Astra submission #2 .4989 | .4779 .3656 .1566 .2470 (4-day mean .3118, high-speed MAE .02600)
+Claude submission #2 .4862 | .4819 .3561 .2371 .2677 (4-day mean .3357, high-speed MAE .02584)
+
+Focus on worst-day stability while maximizing the mean, and improve large movements without overpredicting during idle periods. Consider the input mismatch when Ridge estimates drift. Extra emphasis on generalization with only 3 training days and heavily overlapping windows. No extra features are provided. Keep latency below 20 ms per frame on CPU. Avoid costly large or dilated convolutions on the local PyTorch 2.2 GPU. No code copied from the other contestant. No score feedback after this one submission. Return Python only.
+
+Previous submission #2:
