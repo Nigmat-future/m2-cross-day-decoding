@@ -1,3 +1,4 @@
 *.py -text
 *.txt -text
 *.ipynb -text
+round3/*.json -text
