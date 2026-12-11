@@ -1,6 +1,7 @@
 __pycache__/
 *.log
 runs/
+scores/
 empty/
 .ipynb_checkpoints/
 *.nwb
