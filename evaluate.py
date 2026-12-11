@@ -149,17 +149,19 @@ def evaluate(folder):
     for day in days:
         labels = []
         predicted = {k: [] for k in result}
-        for row in data:
+        for row in (r for r in data if r['session_id']==day):
             _, x, y, mask = reconstruct(row)
             batch, times = stream(x,models,fit)
             labels.append(y[mask])
             for key in result:
                 predicted[key].append(batch[key][mask])
                 timings[key].extend(times[key])
+        assert len(labels) == sum(r['session_id']==day for r in data)
         for key in result:
             result[key]['days'][day] = metrics(np.vstack(labels),np.vstack(predicted[key]),fit['threshold'])
     for key,obj in result.items():
         scores = list(obj['days'].values())
+        assert len(timings[key]) == sum(r['files']['x.npy']['shape'][0] for r in data)
         obj['r2'] = float(np.mean([s['r2'] for s in scores]))
         obj['peak_mae'] = float(np.mean([s['peak_mae'] for s in scores]))
         obj['worst'] = min(s['r2'] for s in scores)
