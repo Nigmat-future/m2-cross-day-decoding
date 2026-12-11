@@ -1,0 +1,9 @@
+__pycache__/
+*.log
+runs/
+empty/
+.ipynb_checkpoints/
+*.nwb
+*.npy
+*.npz
+*.pt
