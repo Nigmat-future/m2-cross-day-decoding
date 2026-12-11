@@ -1,0 +1,10 @@
+Round 3 overrides the number of training and test dates in the original task. Design one revised architecture for long-horizon generalization across recording days. Your own v2 code is attached. You may revise or replace it. Same input, PyTorch API, parameter cap, 12 epochs, optimizer, latency limit and seeds as before. One response, no tools or data access, no training code, no comments outside Python. Keep it compact. No explicit date conditioning. Only torch, torch.nn, torch.nn.functional and math. Never change global state. Do not return analysis.
+
+Primary evaluation is a separate public longitudinal corpus of the same 96-channel, 20ms, two finger-group velocity task. We will retrain your fixed design from scratch on eight early sessions and blind-score 20 unseen later dates across ~2 years. Channels drift over time, disappear or change tuning. Two target styles are possible. There is no target-day calibration, no updates, no future data. No validation or blind scores provided before submission. The current sample and its 31 previous frames are available, with the same 5-second rolling normalization and two Ridge channels as before. Use 60000 trainable parameters or less. Primary metric: median across three seeds of the equal-weight mean of per-date variance-weighted R2. Aim to improve the lower tail without losing mean performance. Secondary: worst quartile mean R2, high-speed MAE.
+
+Shared previous feedback on a DIFFERENT corpus. V2 performance (validation R2; median per-day R2 for four later days; four-day mean R2; fast MAE):
+Astra v2  .5292 | .5034 .3494 .1697 .2587 | .3207 .025057
+Claude v2 .4904 | .4898 .3510 .2216 .2283 | .3246 .025390
+Both benefited from weakening the direct Ridge shortcut for fast movements. Some days even simple Ridge generalizes badly. Do not hard-code past scores or dates. Original labels and data are unavailable. Important: avoid slow dilated convolution kernels on PyTorch 2.2. Do NOT copy the other contestant. Provide a fresh, runnable candidate for this single attempt.
+
+Your v2 submission:
